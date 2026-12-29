@@ -11,13 +11,13 @@ from words import load_guesses, load_answers
 from engine import Game
 from agent import play_game
 from report import build_table, write_table
+from agent import AgentConfig
 
 RUN_DIR = Path(__file__).parent / "runs"
 RUN_DIR.mkdir(exist_ok=True)
 
 def run_eval(config: dict) -> dict:
-    model_name = config["model_name"]
-    prompt_fn = PROMPTS[config["prompt_name"]]
+    agent_config = AgentConfig(model_name=config["model_name"], prompt_fn=PROMPTS[config["prompt_name"]], temperature=config["temperature"])
     rng = random.Random(config["seed"])
     n = config["n"]
     answer_set = rng.sample(load_answers(), n)
@@ -28,13 +28,13 @@ def run_eval(config: dict) -> dict:
     start = time.perf_counter()
     for i, answer in enumerate(answer_set):
         game = Game(answer, valid_guesses)
-        result = play_game(game, model_name, prompt_fn)
+        result = play_game(game, agent_config)
         records.append({
             "answer": answer,
             "scores": {name: fn(result) for name, fn in SCORERS.items()},
             "result": asdict(result),
         })
-        print(f"game {i + 1}: {"won" if result.won else "lost"}", flush=True)
+        print(f"game {i + 1}: {"won" if result.won else "lost"} | Answer: {answer} | Guesses: {[r["raw"] for r in result.attempts]}", flush=True)
     elapsed = time.perf_counter() - start
 
     return {
@@ -79,7 +79,7 @@ def save_run(data: dict) -> Path:
     return path
 
 if __name__ == "__main__":
-    config = {"model_name": "qwen2.5:3b", "prompt_name": "v4", "n": 100, "seed": 42}
+    config = {"model_name": "qwen2.5:7b", "prompt_name": "v5", "temperature": 0.8, "n": 100, "seed": 42}
     data = run_eval(config)
     table = build_table(data["summary"])
     run_path = save_run(data)

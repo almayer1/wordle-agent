@@ -1,0 +1,8648 @@
+{
+  "config": {
+    "model_name": "qwen2.5:7b",
+    "prompt_name": "v5",
+    "temperature": 0.8,
+    "n": 100,
+    "seed": 42
+  },
+  "answers": [
+    "CRAFT",
+    "ARDOR",
+    "LEVEL",
+    "HUMPH",
+    "GRIND",
+    "DONOR",
+    "CLOUT",
+    "WATER",
+    "CHAOS",
+    "SHIRE",
+    "AWAIT",
+    "AUDIO",
+    "CHOSE",
+    "GRAIN",
+    "HAREM",
+    "TITAN",
+    "AROSE",
+    "WREST",
+    "FROND",
+    "WATCH",
+    "SHEEP",
+    "GRATE",
+    "SONAR",
+    "LITHE",
+    "ADORN",
+    "EMPTY",
+    "SHOAL",
+    "PENCE",
+    "LIPID",
+    "EIGHT",
+    "GOLLY",
+    "PASTE",
+    "CLOUD",
+    "CHOIR",
+    "REBEL",
+    "CLAIM",
+    "PRIMO",
+    "PICKY",
+    "KNIFE",
+    "BEING",
+    "SPOOL",
+    "VERVE",
+    "CYNIC",
+    "REACH",
+    "CADET",
+    "WHOOP",
+    "MARCH",
+    "PROUD",
+    "FOIST",
+    "BROKE",
+    "BESET",
+    "GUIDE",
+    "MAIZE",
+    "CAMEO",
+    "HARPY",
+    "CLOAK",
+    "SPEED",
+    "PUPAL",
+    "EQUAL",
+    "QUEST",
+    "POSIT",
+    "GIVEN",
+    "LAGER",
+    "BRUTE",
+    "FALSE",
+    "VAPOR",
+    "HUMOR",
+    "ERECT",
+    "SQUAT",
+    "REARM",
+    "LAUGH",
+    "WOODY",
+    "GRAPH",
+    "ODDLY",
+    "BLOWN",
+    "GULCH",
+    "AWAKE",
+    "NEEDY",
+    "SANER",
+    "LAPEL",
+    "BREED",
+    "GLAZE",
+    "NASTY",
+    "GLOBE",
+    "THIEF",
+    "ROWDY",
+    "SPOOF",
+    "DRANK",
+    "KNOCK",
+    "HUTCH",
+    "WRING",
+    "VISIT",
+    "KITTY",
+    "SILKY",
+    "SALAD",
+    "PROVE",
+    "GRAPE",
+    "DODGE",
+    "TOUCH",
+    "TEACH"
+  ],
+  "records": [
+    {
+      "answer": "CRAFT",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CRAGS",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CRAZY",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CRACK",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CRAAL",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CRAIC",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CRAGS",
+            "guess": "CRAGS",
+            "error": null
+          },
+          {
+            "raw": "CRAZY",
+            "guess": "CRAZY",
+            "error": null
+          },
+          {
+            "raw": "CRACK",
+            "guess": "CRACK",
+            "error": null
+          },
+          {
+            "raw": "CRAAL",
+            "guess": "CRAAL",
+            "error": null
+          },
+          {
+            "raw": "CRAIC",
+            "guess": "CRAIC",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "ARDOR",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "ARBOR",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "ARMOR",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "ARDOR",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ARBOR",
+            "guess": "ARBOR",
+            "error": null
+          },
+          {
+            "raw": "ARMOR",
+            "guess": "ARMOR",
+            "error": null
+          },
+          {
+            "raw": "ARDOR",
+            "guess": "ARDOR",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "LEVEL",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "TEXES",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "BEVEL",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "DEVEL",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "KEVEL",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "LEVEL",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "TEXES",
+            "guess": "TEXES",
+            "error": null
+          },
+          {
+            "raw": "BEVEL",
+            "guess": "BEVEL",
+            "error": null
+          },
+          {
+            "raw": "DEVEL",
+            "guess": "DEVEL",
+            "error": null
+          },
+          {
+            "raw": "KEVEL",
+            "guess": "KEVEL",
+            "error": null
+          },
+          {
+            "raw": "LEVEL",
+            "guess": "LEVEL",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "HUMPH",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "MUMMS",
+            [
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "GUMMY",
+            [
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "BUMPH",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "HUMPH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "MUMMS",
+            "guess": "MUMMS",
+            "error": null
+          },
+          {
+            "raw": "GUMMY",
+            "guess": "GUMMY",
+            "error": null
+          },
+          {
+            "raw": "BUMPH",
+            "guess": "BUMPH",
+            "error": null
+          },
+          {
+            "raw": "HUMPH",
+            "guess": "HUMPH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GRIND",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "DRINK",
+            [
+              1,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "GRIND",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "DRINK",
+            "guess": "DRINK",
+            "error": null
+          },
+          {
+            "raw": "GRIND",
+            "guess": "GRIND",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "DONOR",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "HONOR",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "DONOR",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "HONOR",
+            "guess": "HONOR",
+            "error": null
+          },
+          {
+            "raw": "DONOR",
+            "guess": "DONOR",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CLOUT",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "CUBBY",
+            [
+              2,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "COUPS",
+            [
+              2,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "CHOUX",
+            [
+              2,
+              0,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "CLOUT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CUBBY",
+            "guess": "CUBBY",
+            "error": null
+          },
+          {
+            "raw": "COUPS",
+            "guess": "COUPS",
+            "error": null
+          },
+          {
+            "raw": "CHOUX",
+            "guess": "CHOUX",
+            "error": null
+          },
+          {
+            "raw": "CLOUT",
+            "guess": "CLOUT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "WATER",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "FADER",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "EAGER",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "HAVER",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "RAWER",
+            [
+              0,
+              2,
+              1,
+              2,
+              2
+            ]
+          ],
+          [
+            "WATER",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "FADER",
+            "guess": "FADER",
+            "error": null
+          },
+          {
+            "raw": "EAGER",
+            "guess": "EAGER",
+            "error": null
+          },
+          {
+            "raw": "HAVER",
+            "guess": "HAVER",
+            "error": null
+          },
+          {
+            "raw": "RAWER",
+            "guess": "RAWER",
+            "error": null
+          },
+          {
+            "raw": "WATER",
+            "guess": "WATER",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CHAOS",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CLAMS",
+            [
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "COATS",
+            [
+              2,
+              1,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "CHAOS",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CLAMS",
+            "guess": "CLAMS",
+            "error": null
+          },
+          {
+            "raw": "COATS",
+            "guess": "COATS",
+            "error": null
+          },
+          {
+            "raw": "CHAOS",
+            "guess": "CHAOS",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SHIRE",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "VERSE",
+            [
+              0,
+              0,
+              1,
+              1,
+              2
+            ]
+          ],
+          [
+            "STORE",
+            [
+              2,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "SHIRE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "VERSE",
+            "guess": "VERSE",
+            "error": null
+          },
+          {
+            "raw": "STORE",
+            "guess": "STORE",
+            "error": null
+          },
+          {
+            "raw": "SHIRE",
+            "guess": "SHIRE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "AWAIT",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "AYAYA",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "ABASH",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "AGAMA",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "AWATO",
+            [
+              2,
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "AWAIT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "AYAYA",
+            "guess": "AYAYA",
+            "error": null
+          },
+          {
+            "raw": "ABASH",
+            "guess": "ABASH",
+            "error": null
+          },
+          {
+            "raw": "AGAMA",
+            "guess": "AGAMA",
+            "error": null
+          },
+          {
+            "raw": "AWATO",
+            "guess": "AWATO",
+            "error": null
+          },
+          {
+            "raw": "AWAIT",
+            "guess": "AWAIT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "AUDIO",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "VAULT",
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "PUJAH",
+            [
+              0,
+              2,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "DUKKA",
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "AUDIO",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "VAULT",
+            "guess": "VAULT",
+            "error": null
+          },
+          {
+            "raw": "PUJAH",
+            "guess": "PUJAH",
+            "error": null
+          },
+          {
+            "raw": "DUKKA",
+            "guess": "DUKKA",
+            "error": null
+          },
+          {
+            "raw": "AUDIO",
+            "guess": "AUDIO",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CHOSE",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "COOZE",
+            [
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "CLOSE",
+            [
+              2,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "CHOSE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "COOZE",
+            "guess": "COOZE",
+            "error": null
+          },
+          {
+            "raw": "CLOSE",
+            "guess": "CLOSE",
+            "error": null
+          },
+          {
+            "raw": "CHOSE",
+            "guess": "CHOSE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GRAIN",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "BRAIN",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "GRAIN",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BRAIN",
+            "guess": "BRAIN",
+            "error": null
+          },
+          {
+            "raw": "GRAIN",
+            "guess": "GRAIN",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "HAREM",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "PAPER",
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          [
+            "RAVES",
+            [
+              1,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "EARED",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "HAREM",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "PAPER",
+            "guess": "PAPER",
+            "error": null
+          },
+          {
+            "raw": "RAVES",
+            "guess": "RAVES",
+            "error": null
+          },
+          {
+            "raw": "EARED",
+            "guess": "EARED",
+            "error": null
+          },
+          {
+            "raw": "HAREM",
+            "guess": "HAREM",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "TITAN",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "APIAN",
+            [
+              0,
+              0,
+              1,
+              2,
+              2
+            ]
+          ],
+          [
+            "ZIGAN",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "DIWAN",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "TITAN",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "APIAN",
+            "guess": "APIAN",
+            "error": null
+          },
+          {
+            "raw": "ZIGAN",
+            "guess": "ZIGAN",
+            "error": null
+          },
+          {
+            "raw": "DIWAN",
+            "guess": "DIWAN",
+            "error": null
+          },
+          {
+            "raw": "TITAN",
+            "guess": "TITAN",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "AROSE",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "ARISE",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "AROSE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ARISE",
+            "guess": "ARISE",
+            "error": null
+          },
+          {
+            "raw": "AROSE",
+            "guess": "AROSE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "WREST",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "PREMS",
+            [
+              0,
+              2,
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            "FRESH",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "TREST",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "DREST",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "WREST",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "PREMS",
+            "guess": "PREMS",
+            "error": null
+          },
+          {
+            "raw": "FRESH",
+            "guess": "FRESH",
+            "error": null
+          },
+          {
+            "raw": "TREST",
+            "guess": "TREST",
+            "error": null
+          },
+          {
+            "raw": "DREST",
+            "guess": "DREST",
+            "error": null
+          },
+          {
+            "raw": "WREST",
+            "guess": "WREST",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "FROND",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "BRUNT",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "GRINS",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "DRONY",
+            [
+              1,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "FROND",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BRUNT",
+            "guess": "BRUNT",
+            "error": null
+          },
+          {
+            "raw": "GRINS",
+            "guess": "GRINS",
+            "error": null
+          },
+          {
+            "raw": "DRONY",
+            "guess": "DRONY",
+            "error": null
+          },
+          {
+            "raw": "FROND",
+            "guess": "FROND",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "WATCH",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "JACKS",
+            [
+              0,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "MATCH",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "BATCH",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "PATCH",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "WATCH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "JACKS",
+            "guess": "JACKS",
+            "error": null
+          },
+          {
+            "raw": "MATCH",
+            "guess": "MATCH",
+            "error": null
+          },
+          {
+            "raw": "BATCH",
+            "guess": "BATCH",
+            "error": null
+          },
+          {
+            "raw": "PATCH",
+            "guess": "PATCH",
+            "error": null
+          },
+          {
+            "raw": "WATCH",
+            "guess": "WATCH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SHEEP",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "FEEDS",
+            [
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            "SHEET",
+            [
+              2,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "SHEEL",
+            [
+              2,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "SHEEP",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "FEEDS",
+            "guess": "FEEDS",
+            "error": null
+          },
+          {
+            "raw": "SHEET",
+            "guess": "SHEET",
+            "error": null
+          },
+          {
+            "raw": "SHEEL",
+            "guess": "SHEEL",
+            "error": null
+          },
+          {
+            "raw": "SHEEP",
+            "guess": "SHEEP",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GRATE",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GRAPE",
+            [
+              2,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GRADE",
+            [
+              2,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GRAVE",
+            [
+              2,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GRATE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GRAPE",
+            "guess": "GRAPE",
+            "error": null
+          },
+          {
+            "raw": "GRADE",
+            "guess": "GRADE",
+            "error": null
+          },
+          {
+            "raw": "GRAVE",
+            "guess": "GRAVE",
+            "error": null
+          },
+          {
+            "raw": "GRATE",
+            "guess": "GRATE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SONAR",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "FURAN",
+            [
+              0,
+              0,
+              1,
+              2,
+              1
+            ]
+          ],
+          [
+            "MINAR",
+            [
+              0,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "SONAR",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "FURAN",
+            "guess": "FURAN",
+            "error": null
+          },
+          {
+            "raw": "MINAR",
+            "guess": "MINAR",
+            "error": null
+          },
+          {
+            "raw": "SONAR",
+            "guess": "SONAR",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "LITHE",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "TOISE",
+            [
+              1,
+              0,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "FITTE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "YITIE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "BITTE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "WITHE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "TOISE",
+            "guess": "TOISE",
+            "error": null
+          },
+          {
+            "raw": "FITTE",
+            "guess": "FITTE",
+            "error": null
+          },
+          {
+            "raw": "YITIE",
+            "guess": "YITIE",
+            "error": null
+          },
+          {
+            "raw": "BITTE",
+            "guess": "BITTE",
+            "error": null
+          },
+          {
+            "raw": "WITHE",
+            "guess": "WITHE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "ADORN",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "NAVAR",
+            [
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "INFRA",
+            [
+              0,
+              1,
+              0,
+              2,
+              1
+            ]
+          ],
+          [
+            "ADORN",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "NAVAR",
+            "guess": "NAVAR",
+            "error": null
+          },
+          {
+            "raw": "INFRA",
+            "guess": "INFRA",
+            "error": null
+          },
+          {
+            "raw": "ADORN",
+            "guess": "ADORN",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "EMPTY",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "LIBEL",
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "MEETS",
+            [
+              1,
+              1,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "EMPTY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "LIBEL",
+            "guess": "LIBEL",
+            "error": null
+          },
+          {
+            "raw": "MEETS",
+            "guess": "MEETS",
+            "error": null
+          },
+          {
+            "raw": "EMPTY",
+            "guess": "EMPTY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SHOAL",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "ADMIT",
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SPYAL",
+            [
+              2,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "SABAL",
+            [
+              2,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "SALAL",
+            [
+              2,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GAOZY",
+            "guess": "GAOZY",
+            "error": "guess must be in word bank, got 'GAOZY'"
+          },
+          {
+            "raw": "ADMIT",
+            "guess": "ADMIT",
+            "error": null
+          },
+          {
+            "raw": "SPYAL",
+            "guess": "SPYAL",
+            "error": null
+          },
+          {
+            "raw": "SABAL",
+            "guess": "SABAL",
+            "error": null
+          },
+          {
+            "raw": "SALAL",
+            "guess": "SALAL",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PENCE",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              0,
+              1,
+              2
+            ]
+          ],
+          [
+            "UNCLE",
+            [
+              0,
+              1,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "MINCE",
+            [
+              0,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "NONCE",
+            [
+              0,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "FENCE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "HENCE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "UNCLE",
+            "guess": "UNCLE",
+            "error": null
+          },
+          {
+            "raw": "MINCE",
+            "guess": "MINCE",
+            "error": null
+          },
+          {
+            "raw": "NONCE",
+            "guess": "NONCE",
+            "error": null
+          },
+          {
+            "raw": "FENCE",
+            "guess": "FENCE",
+            "error": null
+          },
+          {
+            "raw": "HENCE",
+            "guess": "HENCE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "LIPID",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "WOOLY",
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "TULIP",
+            [
+              0,
+              0,
+              1,
+              2,
+              1
+            ]
+          ],
+          [
+            "LIPID",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "WOOLY",
+            "guess": "WOOLY",
+            "error": null
+          },
+          {
+            "raw": "TULIP",
+            "guess": "TULIP",
+            "error": null
+          },
+          {
+            "raw": "LIPID",
+            "guess": "LIPID",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "EIGHT",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "EMITS",
+            [
+              2,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "EIGHT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "EMITS",
+            "guess": "EMITS",
+            "error": null
+          },
+          {
+            "raw": "EIGHT",
+            "guess": "EIGHT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GOLLY",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SWISH",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "LOGGY",
+            [
+              1,
+              2,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "GODLY",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "GOLLY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SWISH",
+            "guess": "SWISH",
+            "error": null
+          },
+          {
+            "raw": "LOGGY",
+            "guess": "LOGGY",
+            "error": null
+          },
+          {
+            "raw": "GODLY",
+            "guess": "GODLY",
+            "error": null
+          },
+          {
+            "raw": "GOLLY",
+            "guess": "GOLLY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PASTE",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "ABODE",
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "PAISE",
+            [
+              2,
+              2,
+              0,
+              1,
+              2
+            ]
+          ],
+          [
+            "PASTE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ABODE",
+            "guess": "ABODE",
+            "error": null
+          },
+          {
+            "raw": "TAUSE",
+            "guess": "TAUSE",
+            "error": "guess must be in word bank, got 'TAUSE'"
+          },
+          {
+            "raw": "PAISE",
+            "guess": "PAISE",
+            "error": null
+          },
+          {
+            "raw": "PASTE",
+            "guess": "PASTE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CLOUD",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 2,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRATE",
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "CHICS",
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "CLOUD",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crate",
+            "guess": "CRATE",
+            "error": null
+          },
+          {
+            "raw": "CHICS",
+            "guess": "CHICS",
+            "error": null
+          },
+          {
+            "raw": "COGGY",
+            "guess": "COGGY",
+            "error": "guess must be in word bank, got 'COGGY'"
+          },
+          {
+            "raw": "CUDDL",
+            "guess": "CUDDL",
+            "error": "guess must be in word bank, got 'CUDDL'"
+          },
+          {
+            "raw": "CLOUD",
+            "guess": "CLOUD",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CHOIR",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "CURLS",
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "CHIRR",
+            [
+              2,
+              2,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "CHOIR",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CURLS",
+            "guess": "CURLS",
+            "error": null
+          },
+          {
+            "raw": "CHIRR",
+            "guess": "CHIRR",
+            "error": null
+          },
+          {
+            "raw": "CHOIR",
+            "guess": "CHOIR",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "REBEL",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "HERES",
+            [
+              0,
+              2,
+              1,
+              2,
+              0
+            ]
+          ],
+          [
+            "FEVER",
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          [
+            "REKEY",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "REMET",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "HERES",
+            "guess": "HERES",
+            "error": null
+          },
+          {
+            "raw": "FEVER",
+            "guess": "FEVER",
+            "error": null
+          },
+          {
+            "raw": "REKEY",
+            "guess": "REKEY",
+            "error": null
+          },
+          {
+            "raw": "REDEL",
+            "guess": "REDEL",
+            "error": "guess must be in word bank, got 'REDEL'"
+          },
+          {
+            "raw": "REMET",
+            "guess": "REMET",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CLAIM",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "COALY",
+            [
+              2,
+              0,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "CLACK",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CLATS",
+            [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CLAMP",
+            [
+              2,
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "CLAIM",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "COALY",
+            "guess": "COALY",
+            "error": null
+          },
+          {
+            "raw": "CLACK",
+            "guess": "CLACK",
+            "error": null
+          },
+          {
+            "raw": "CLATS",
+            "guess": "CLATS",
+            "error": null
+          },
+          {
+            "raw": "CLAMP",
+            "guess": "CLAMP",
+            "error": null
+          },
+          {
+            "raw": "CLAIM",
+            "guess": "CLAIM",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PRIMO",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "GROSS",
+            [
+              0,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "ORLOP",
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "PRIOR",
+            [
+              2,
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "PRIMO",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GROSS",
+            "guess": "GROSS",
+            "error": null
+          },
+          {
+            "raw": "ORLOP",
+            "guess": "ORLOP",
+            "error": null
+          },
+          {
+            "raw": "PRIOR",
+            "guess": "PRIOR",
+            "error": null
+          },
+          {
+            "raw": "PRIMO",
+            "guess": "PRIMO",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PICKY",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SCOUT",
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "PICKY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SCOUT",
+            "guess": "SCOUT",
+            "error": null
+          },
+          {
+            "raw": "PICKY",
+            "guess": "PICKY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "KNIFE",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          ],
+          [
+            "NOISE",
+            [
+              1,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "KNIFE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "NOISE",
+            "guess": "NOISE",
+            "error": null
+          },
+          {
+            "raw": "KNIFE",
+            "guess": "KNIFE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "BEING",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ],
+          [
+            "EBONY",
+            [
+              1,
+              1,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "BLENT",
+            [
+              2,
+              0,
+              1,
+              2,
+              0
+            ]
+          ],
+          [
+            "BENNI",
+            [
+              2,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          [
+            "BEING",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "EBONY",
+            "guess": "EBONY",
+            "error": null
+          },
+          {
+            "raw": "BLENT",
+            "guess": "BLENT",
+            "error": null
+          },
+          {
+            "raw": "BENNI",
+            "guess": "BENNI",
+            "error": null
+          },
+          {
+            "raw": "BEING",
+            "guess": "BEING",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SPOOL",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "STOOD",
+            [
+              2,
+              0,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "SHOOK",
+            [
+              2,
+              0,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "SLOOP",
+            [
+              2,
+              1,
+              2,
+              2,
+              1
+            ]
+          ],
+          [
+            "SPOOL",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "STOOD",
+            "guess": "STOOD",
+            "error": null
+          },
+          {
+            "raw": "SHOOK",
+            "guess": "SHOOK",
+            "error": null
+          },
+          {
+            "raw": "SLOOP",
+            "guess": "SLOOP",
+            "error": null
+          },
+          {
+            "raw": "SPOOL",
+            "guess": "SPOOL",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "VERVE",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "REEDE",
+            [
+              1,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "HERSE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "EERIE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "KERVE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "PERVE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "REEDE",
+            "guess": "REEDE",
+            "error": null
+          },
+          {
+            "raw": "HERSE",
+            "guess": "HERSE",
+            "error": null
+          },
+          {
+            "raw": "EERIE",
+            "guess": "EERIE",
+            "error": null
+          },
+          {
+            "raw": "KERVE",
+            "guess": "KERVE",
+            "error": null
+          },
+          {
+            "raw": "PERVE",
+            "guess": "PERVE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CYNIC",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "CONUS",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "CYNIC",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CONUS",
+            "guess": "CONUS",
+            "error": null
+          },
+          {
+            "raw": "CYNIC",
+            "guess": "CYNIC",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "REACH",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              1,
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            "REACT",
+            [
+              2,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "REACH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "REACT",
+            "guess": "REACT",
+            "error": null
+          },
+          {
+            "raw": "REACH",
+            "guess": "REACH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CADET",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "CAVES",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "CAKEY",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "CAPEX",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "CAVED",
+            [
+              2,
+              2,
+              0,
+              2,
+              1
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CAVES",
+            "guess": "CAVES",
+            "error": null
+          },
+          {
+            "raw": "CAKEY",
+            "guess": "CAKEY",
+            "error": null
+          },
+          {
+            "raw": "CADEX",
+            "guess": "CADEX",
+            "error": "guess must be in word bank, got 'CADEX'"
+          },
+          {
+            "raw": "CAPEX",
+            "guess": "CAPEX",
+            "error": null
+          },
+          {
+            "raw": "CAVED",
+            "guess": "CAVED",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "WHOOP",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "TOYOS",
+            [
+              0,
+              1,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "GLOOM",
+            [
+              0,
+              0,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "WHOOP",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "TOYOS",
+            "guess": "TOYOS",
+            "error": null
+          },
+          {
+            "raw": "GLOOM",
+            "guess": "GLOOM",
+            "error": null
+          },
+          {
+            "raw": "WHOOP",
+            "guess": "WHOOP",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "MARCH",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "FARCI",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "BARCA",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "MARCH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "FARCI",
+            "guess": "FARCI",
+            "error": null
+          },
+          {
+            "raw": "BARCA",
+            "guess": "BARCA",
+            "error": null
+          },
+          {
+            "raw": "MARCH",
+            "guess": "MARCH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PROUD",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "ORBIT",
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "DROOG",
+            [
+              1,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "PROUD",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "DRIPP",
+            "guess": "DRIPP",
+            "error": "guess must be in word bank, got 'DRIPP'"
+          },
+          {
+            "raw": "ORBIT",
+            "guess": "ORBIT",
+            "error": null
+          },
+          {
+            "raw": "DROOG",
+            "guess": "DROOG",
+            "error": null
+          },
+          {
+            "raw": "PROUD",
+            "guess": "PROUD",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "FOIST",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "MILDS",
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "SWITH",
+            [
+              1,
+              0,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "QUIST",
+            [
+              0,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "FOIST",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "MILDS",
+            "guess": "MILDS",
+            "error": null
+          },
+          {
+            "raw": "SWITH",
+            "guess": "SWITH",
+            "error": null
+          },
+          {
+            "raw": "QUIST",
+            "guess": "QUIST",
+            "error": null
+          },
+          {
+            "raw": "FOIST",
+            "guess": "FOIST",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "BROKE",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "WRITE",
+            [
+              0,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "ERODE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "FROZE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "PROBE",
+            [
+              0,
+              2,
+              2,
+              1,
+              2
+            ]
+          ],
+          [
+            "BROSE",
+            [
+              2,
+              2,
+              2,
+              0,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "WRITE",
+            "guess": "WRITE",
+            "error": null
+          },
+          {
+            "raw": "ERODE",
+            "guess": "ERODE",
+            "error": null
+          },
+          {
+            "raw": "FROZE",
+            "guess": "FROZE",
+            "error": null
+          },
+          {
+            "raw": "PROBE",
+            "guess": "PROBE",
+            "error": null
+          },
+          {
+            "raw": "BROSE",
+            "guess": "BROSE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "BESET",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "GLEED",
+            [
+              0,
+              0,
+              1,
+              2,
+              0
+            ]
+          ],
+          [
+            "YESES",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "BESET",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GLEED",
+            "guess": "GLEED",
+            "error": null
+          },
+          {
+            "raw": "YESES",
+            "guess": "YESES",
+            "error": null
+          },
+          {
+            "raw": "BESET",
+            "guess": "BESET",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GUIDE",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "SLIME",
+            [
+              0,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "OGIVE",
+            [
+              0,
+              1,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GUIDE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SLIME",
+            "guess": "SLIME",
+            "error": null
+          },
+          {
+            "raw": "OGIVE",
+            "guess": "OGIVE",
+            "error": null
+          },
+          {
+            "raw": "GUIDE",
+            "guess": "GUIDE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "MAIZE",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "ALGAE",
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "PAISE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "BAIZE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "MAIZE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ALGAE",
+            "guess": "ALGAE",
+            "error": null
+          },
+          {
+            "raw": "PAISE",
+            "guess": "PAISE",
+            "error": null
+          },
+          {
+            "raw": "BAIZE",
+            "guess": "BAIZE",
+            "error": null
+          },
+          {
+            "raw": "MAIZE",
+            "guess": "MAIZE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CAMEO",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 3,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "CAVES",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "CAKEY",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CALED",
+            "guess": "CALED",
+            "error": "guess must be in word bank, got 'CALED'"
+          },
+          {
+            "raw": "CAVES",
+            "guess": "CAVES",
+            "error": null
+          },
+          {
+            "raw": "CAKEY",
+            "guess": "CAKEY",
+            "error": null
+          },
+          {
+            "raw": "CADEX",
+            "guess": "CADEX",
+            "error": "guess must be in word bank, got 'CADEX'"
+          },
+          {
+            "raw": "CALED",
+            "guess": "CALED",
+            "error": "guess must be in word bank, got 'CALED'"
+          }
+        ]
+      }
+    },
+    {
+      "answer": "HARPY",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "PAYOR",
+            [
+              1,
+              2,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "RASPY",
+            [
+              1,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "HARPY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "PAYOR",
+            "guess": "PAYOR",
+            "error": null
+          },
+          {
+            "raw": "RASPY",
+            "guess": "RASPY",
+            "error": null
+          },
+          {
+            "raw": "HARPY",
+            "guess": "HARPY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "CLOAK",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "CADGY",
+            [
+              2,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "COCAS",
+            [
+              2,
+              1,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "CLOAK",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "CADGY",
+            "guess": "CADGY",
+            "error": null
+          },
+          {
+            "raw": "COCAS",
+            "guess": "COCAS",
+            "error": null
+          },
+          {
+            "raw": "CLOAK",
+            "guess": "CLOAK",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SPEED",
+      "scores": {
+        "won": true,
+        "guesses_used": 2,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "SPEED",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SPEED",
+            "guess": "SPEED",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PUPAL",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "ALOOF",
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "LAVAS",
+            [
+              1,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "PALAY",
+            [
+              2,
+              0,
+              1,
+              2,
+              0
+            ]
+          ],
+          [
+            "PIBAL",
+            [
+              2,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "PAPAL",
+            [
+              2,
+              0,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ALOOF",
+            "guess": "ALOOF",
+            "error": null
+          },
+          {
+            "raw": "LAVAS",
+            "guess": "LAVAS",
+            "error": null
+          },
+          {
+            "raw": "PALAY",
+            "guess": "PALAY",
+            "error": null
+          },
+          {
+            "raw": "PIBAL",
+            "guess": "PIBAL",
+            "error": null
+          },
+          {
+            "raw": "PAPAL",
+            "guess": "PAPAL",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "EQUAL",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "BAKED",
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "SPEAK",
+            [
+              0,
+              0,
+              1,
+              2,
+              0
+            ]
+          ],
+          [
+            "EQUAL",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BAKED",
+            "guess": "BAKED",
+            "error": null
+          },
+          {
+            "raw": "SPEAK",
+            "guess": "SPEAK",
+            "error": null
+          },
+          {
+            "raw": "EQUAL",
+            "guess": "EQUAL",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "QUEST",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "EMMYS",
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "SWEET",
+            [
+              1,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GUEST",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "QUEST",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "EMMYS",
+            "guess": "EMMYS",
+            "error": null
+          },
+          {
+            "raw": "SWEET",
+            "guess": "SWEET",
+            "error": null
+          },
+          {
+            "raw": "GUEST",
+            "guess": "GUEST",
+            "error": null
+          },
+          {
+            "raw": "QUEST",
+            "guess": "QUEST",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "POSIT",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "TOOLS",
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "SOFTY",
+            [
+              1,
+              2,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "JOIST",
+            [
+              0,
+              2,
+              1,
+              1,
+              2
+            ]
+          ],
+          [
+            "POSIT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "TOOLS",
+            "guess": "TOOLS",
+            "error": null
+          },
+          {
+            "raw": "SOFTY",
+            "guess": "SOFTY",
+            "error": null
+          },
+          {
+            "raw": "JOIST",
+            "guess": "JOIST",
+            "error": null
+          },
+          {
+            "raw": "POSIT",
+            "guess": "POSIT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GIVEN",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            "LEMON",
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "SHEEN",
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "GIVEN",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "LEMON",
+            "guess": "LEMON",
+            "error": null
+          },
+          {
+            "raw": "SHEEN",
+            "guess": "SHEEN",
+            "error": null
+          },
+          {
+            "raw": "GIVEN",
+            "guess": "GIVEN",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "LAGER",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "RAKER",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "EASER",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "YARER",
+            [
+              0,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "BALER",
+            [
+              0,
+              2,
+              1,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "RAKER",
+            "guess": "RAKER",
+            "error": null
+          },
+          {
+            "raw": "WASER",
+            "guess": "WASER",
+            "error": "guess must be in word bank, got 'WASER'"
+          },
+          {
+            "raw": "EASER",
+            "guess": "EASER",
+            "error": null
+          },
+          {
+            "raw": "YARER",
+            "guess": "YARER",
+            "error": null
+          },
+          {
+            "raw": "Baler",
+            "guess": "BALER",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "BRUTE",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "DRUPE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "BRUTE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "DRUPE",
+            "guess": "DRUPE",
+            "error": null
+          },
+          {
+            "raw": "BRUNE",
+            "guess": "BRUNE",
+            "error": "guess must be in word bank, got 'BRUNE'"
+          },
+          {
+            "raw": "BRUTE",
+            "guess": "BRUTE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "FALSE",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "GAUGE",
+            [
+              0,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "LAPSE",
+            [
+              1,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "VALSE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "FALSE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GAUGE",
+            "guess": "GAUGE",
+            "error": null
+          },
+          {
+            "raw": "LAPSE",
+            "guess": "LAPSE",
+            "error": null
+          },
+          {
+            "raw": "VALSE",
+            "guess": "VALSE",
+            "error": null
+          },
+          {
+            "raw": "FALSE",
+            "guess": "FALSE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "VAPOR",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "PARRY",
+            [
+              1,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "RAMPS",
+            [
+              1,
+              2,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "VAPOR",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "PARRY",
+            "guess": "PARRY",
+            "error": null
+          },
+          {
+            "raw": "RAMPS",
+            "guess": "RAMPS",
+            "error": null
+          },
+          {
+            "raw": "VAPOR",
+            "guess": "VAPOR",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "HUMOR",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SMIRK",
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "RUMLY",
+            [
+              1,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "TUMOR",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "HUMOR",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SMIRK",
+            "guess": "SMIRK",
+            "error": null
+          },
+          {
+            "raw": "RUMLY",
+            "guess": "RUMLY",
+            "error": null
+          },
+          {
+            "raw": "TUMOR",
+            "guess": "TUMOR",
+            "error": null
+          },
+          {
+            "raw": "HUMOR",
+            "guess": "HUMOR",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "ERECT",
+      "scores": {
+        "won": true,
+        "guesses_used": 2,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "ERECT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ERECT",
+            "guess": "ERECT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SQUAT",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "BAITS",
+            [
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            "SPLAT",
+            [
+              2,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "SQUAT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BAITS",
+            "guess": "BAITS",
+            "error": null
+          },
+          {
+            "raw": "SPLAT",
+            "guess": "SPLAT",
+            "error": null
+          },
+          {
+            "raw": "Squat",
+            "guess": "SQUAT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "REARM",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            "FEARS",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "HEARD",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "REARM",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "FEARS",
+            "guess": "FEARS",
+            "error": null
+          },
+          {
+            "raw": "HEARD",
+            "guess": "HEARD",
+            "error": null
+          },
+          {
+            "raw": "REARM",
+            "guess": "REARM",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "LAUGH",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "BAILS",
+            [
+              0,
+              2,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "PAPAL",
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "HALWA",
+            [
+              1,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "LATHY",
+            [
+              2,
+              2,
+              0,
+              1,
+              0
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BAILS",
+            "guess": "BAILS",
+            "error": null
+          },
+          {
+            "raw": "PAPAL",
+            "guess": "PAPAL",
+            "error": null
+          },
+          {
+            "raw": "HALWA",
+            "guess": "HALWA",
+            "error": null
+          },
+          {
+            "raw": "LATHY",
+            "guess": "LATHY",
+            "error": null
+          },
+          {
+            "raw": "LAVIN",
+            "guess": "LAVIN",
+            "error": "guess must be in word bank, got 'LAVIN'"
+          }
+        ]
+      }
+    },
+    {
+      "answer": "WOODY",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SUDSY",
+            [
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "DITTY",
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "HOWDY",
+            [
+              0,
+              2,
+              1,
+              2,
+              2
+            ]
+          ],
+          [
+            "WOODY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SUDSY",
+            "guess": "SUDSY",
+            "error": null
+          },
+          {
+            "raw": "DITTY",
+            "guess": "DITTY",
+            "error": null
+          },
+          {
+            "raw": "HOWDY",
+            "guess": "HOWDY",
+            "error": null
+          },
+          {
+            "raw": "WOODY",
+            "guess": "WOODY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GRAPH",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "URAOS",
+            [
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "GRAMP",
+            [
+              2,
+              2,
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            "GRAPY",
+            [
+              2,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "GRAPH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "URAOS",
+            "guess": "URAOS",
+            "error": null
+          },
+          {
+            "raw": "GRAMP",
+            "guess": "GRAMP",
+            "error": null
+          },
+          {
+            "raw": "GRapy",
+            "guess": "GRAPY",
+            "error": null
+          },
+          {
+            "raw": "GRAPH",
+            "guess": "GRAPH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "ODDLY",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "MOIST",
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "WHOOP",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "BUFFO",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "ODDLY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "MOIST",
+            "guess": "MOIST",
+            "error": null
+          },
+          {
+            "raw": "WHOOP",
+            "guess": "WHOOP",
+            "error": null
+          },
+          {
+            "raw": "BUFFO",
+            "guess": "BUFFO",
+            "error": null
+          },
+          {
+            "raw": "ODDLY",
+            "guess": "ODDLY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "BLOWN",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "NIMPS",
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "KNOWN",
+            [
+              0,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "FLOWN",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "BLOWN",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "NIMPS",
+            "guess": "NIMPS",
+            "error": null
+          },
+          {
+            "raw": "KNOWN",
+            "guess": "KNOWN",
+            "error": null
+          },
+          {
+            "raw": "FLOWN",
+            "guess": "FLOWN",
+            "error": null
+          },
+          {
+            "raw": "BLOWN",
+            "guess": "BLOWN",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GULCH",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "LUCKY",
+            [
+              1,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "GULCH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "LUCKY",
+            "guess": "LUCKY",
+            "error": null
+          },
+          {
+            "raw": "GULCH",
+            "guess": "GULCH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "AWAKE",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "ETAPE",
+            [
+              0,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "AGAZE",
+            [
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "AWAKE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ETAPE",
+            "guess": "ETAPE",
+            "error": null
+          },
+          {
+            "raw": "AGAZE",
+            "guess": "AGAZE",
+            "error": null
+          },
+          {
+            "raw": "AWAKE",
+            "guess": "AWAKE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "NEEDY",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            "WOKEN",
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            "NEUMS",
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "NEEDY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "WOKEN",
+            "guess": "WOKEN",
+            "error": null
+          },
+          {
+            "raw": "NEUMS",
+            "guess": "NEUMS",
+            "error": null
+          },
+          {
+            "raw": "NEEDY",
+            "guess": "NEEDY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SANER",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            "REMAN",
+            [
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            "ANKER",
+            [
+              1,
+              1,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "SANER",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "REMAN",
+            "guess": "REMAN",
+            "error": null
+          },
+          {
+            "raw": "ANKER",
+            "guess": "ANKER",
+            "error": null
+          },
+          {
+            "raw": "SANER",
+            "guess": "SANER",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "LAPEL",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 2,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            "ASKED",
+            [
+              1,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "GAMEY",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "PALET",
+            [
+              1,
+              2,
+              1,
+              2,
+              0
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ASKED",
+            "guess": "ASKED",
+            "error": null
+          },
+          {
+            "raw": "BALEE",
+            "guess": "BALEE",
+            "error": "guess must be in word bank, got 'BALEE'"
+          },
+          {
+            "raw": "GALEV",
+            "guess": "GALEV",
+            "error": "guess must be in word bank, got 'GALEV'"
+          },
+          {
+            "raw": "GAMEY",
+            "guess": "GAMEY",
+            "error": null
+          },
+          {
+            "raw": "PALET",
+            "guess": "PALET",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "BREED",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "GRIEF",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "TRUES",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "PRYER",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "ERRED",
+            [
+              1,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "DREED",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GRIEF",
+            "guess": "GRIEF",
+            "error": null
+          },
+          {
+            "raw": "TRUES",
+            "guess": "TRUES",
+            "error": null
+          },
+          {
+            "raw": "PRYER",
+            "guess": "PRYER",
+            "error": null
+          },
+          {
+            "raw": "ERRED",
+            "guess": "ERRED",
+            "error": null
+          },
+          {
+            "raw": "DREED",
+            "guess": "DREED",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GLAZE",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "TEAZE",
+            [
+              0,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "GLAZE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "TEAZE",
+            "guess": "TEAZE",
+            "error": null
+          },
+          {
+            "raw": "GLAZE",
+            "guess": "GLAZE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "NASTY",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "NAILS",
+            [
+              2,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "NASTY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "NAILS",
+            "guess": "NAILS",
+            "error": null
+          },
+          {
+            "raw": "NASTY",
+            "guess": "NASTY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GLOBE",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 0,
+        "repeated_guesses": 2,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "EXILE",
+            [
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          ],
+          [
+            "ELUDE",
+            [
+              0,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "GLEBE",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "GLEBE",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ],
+          [
+            "GLEBE",
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "EXILE",
+            "guess": "EXILE",
+            "error": null
+          },
+          {
+            "raw": "ELUDE",
+            "guess": "ELUDE",
+            "error": null
+          },
+          {
+            "raw": "GLEBE",
+            "guess": "GLEBE",
+            "error": null
+          },
+          {
+            "raw": "GLEBE",
+            "guess": "GLEBE",
+            "error": null
+          },
+          {
+            "raw": "GLEBE",
+            "guess": "GLEBE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "THIEF",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "MOVED",
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "LEXES",
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "EBBET",
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ],
+          [
+            "THEEK",
+            [
+              2,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "THIEF",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "MOVED",
+            "guess": "MOVED",
+            "error": null
+          },
+          {
+            "raw": "LEXES",
+            "guess": "LEXES",
+            "error": null
+          },
+          {
+            "raw": "EBBET",
+            "guess": "EBBET",
+            "error": null
+          },
+          {
+            "raw": "THEEK",
+            "guess": "THEEK",
+            "error": null
+          },
+          {
+            "raw": "THIEF",
+            "guess": "THIEF",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "ROWDY",
+      "scores": {
+        "won": false,
+        "guesses_used": null,
+        "invalid_count": 1,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": false,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "ROILS",
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "ROUGH",
+            [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "ROOPY",
+            [
+              2,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "ROOMY",
+            [
+              2,
+              2,
+              0,
+              0,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "ROILS",
+            "guess": "ROILS",
+            "error": null
+          },
+          {
+            "raw": "ROUGH",
+            "guess": "ROUGH",
+            "error": null
+          },
+          {
+            "raw": "ROODY",
+            "guess": "ROODY",
+            "error": "guess must be in word bank, got 'ROODY'"
+          },
+          {
+            "raw": "ROOPY",
+            "guess": "ROOPY",
+            "error": null
+          },
+          {
+            "raw": "ROOMY",
+            "guess": "ROOMY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SPOOF",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "BUSTS",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "SKOSH",
+            [
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "SLOOP",
+            [
+              2,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          [
+            "SPOOM",
+            [
+              2,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "SPOOF",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BUSTS",
+            "guess": "BUSTS",
+            "error": null
+          },
+          {
+            "raw": "SKOSH",
+            "guess": "SKOSH",
+            "error": null
+          },
+          {
+            "raw": "SLOOP",
+            "guess": "SLOOP",
+            "error": null
+          },
+          {
+            "raw": "SPOOM",
+            "guess": "SPOOM",
+            "error": null
+          },
+          {
+            "raw": "SPOOF",
+            "guess": "SPOOF",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "DRANK",
+      "scores": {
+        "won": true,
+        "guesses_used": 2,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "DRANK",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "DRANK",
+            "guess": "DRANK",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "KNOCK",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "NICOL",
+            [
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "JUNCO",
+            [
+              0,
+              0,
+              1,
+              2,
+              1
+            ]
+          ],
+          [
+            "KNOCK",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "NICOL",
+            "guess": "NICOL",
+            "error": null
+          },
+          {
+            "raw": "JUNCO",
+            "guess": "JUNCO",
+            "error": null
+          },
+          {
+            "raw": "KNOCK",
+            "guess": "KNOCK",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "HUTCH",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "LOCHS",
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          [
+            "HITCH",
+            [
+              2,
+              0,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "HUTCH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "LOCHS",
+            "guess": "LOCHS",
+            "error": null
+          },
+          {
+            "raw": "HITCH",
+            "guess": "HITCH",
+            "error": null
+          },
+          {
+            "raw": "HUTCH",
+            "guess": "HUTCH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "WRING",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "BRINS",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "PRINK",
+            [
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          [
+            "IRING",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "WRING",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BRINS",
+            "guess": "BRINS",
+            "error": null
+          },
+          {
+            "raw": "PRINK",
+            "guess": "PRINK",
+            "error": null
+          },
+          {
+            "raw": "IRING",
+            "guess": "IRING",
+            "error": null
+          },
+          {
+            "raw": "WRING",
+            "guess": "WRING",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "VISIT",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "BUSKS",
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          [
+            "WISTS",
+            [
+              0,
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          [
+            "VISIT",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "BUSKS",
+            "guess": "BUSKS",
+            "error": null
+          },
+          {
+            "raw": "Wists",
+            "guess": "WISTS",
+            "error": null
+          },
+          {
+            "raw": "VISIT",
+            "guess": "VISIT",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "KITTY",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "LOOPS",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "FIXIT",
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "TIMID",
+            [
+              1,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "WITHY",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "KITTY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "LOOPS",
+            "guess": "LOOPS",
+            "error": null
+          },
+          {
+            "raw": "FIXIT",
+            "guess": "FIXIT",
+            "error": null
+          },
+          {
+            "raw": "TIMID",
+            "guess": "TIMID",
+            "error": null
+          },
+          {
+            "raw": "WITHY",
+            "guess": "WITHY",
+            "error": null
+          },
+          {
+            "raw": "KITTY",
+            "guess": "KITTY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SILKY",
+      "scores": {
+        "won": true,
+        "guesses_used": 5,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SOFTS",
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "SUDSY",
+            [
+              2,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "SILLY",
+            [
+              2,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "SILKY",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "SOFTS",
+            "guess": "SOFTS",
+            "error": null
+          },
+          {
+            "raw": "SUDSY",
+            "guess": "SUDSY",
+            "error": null
+          },
+          {
+            "raw": "Silly",
+            "guess": "SILLY",
+            "error": null
+          },
+          {
+            "raw": "SILKY",
+            "guess": "SILKY",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "SALAD",
+      "scores": {
+        "won": true,
+        "guesses_used": 6,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "GOTTA",
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "MAMMY",
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "HAPAX",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "KAWAU",
+            [
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          ],
+          [
+            "SALAD",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "GOTTA",
+            "guess": "GOTTA",
+            "error": null
+          },
+          {
+            "raw": "MAMMY",
+            "guess": "MAMMY",
+            "error": null
+          },
+          {
+            "raw": "HAPAX",
+            "guess": "HAPAX",
+            "error": null
+          },
+          {
+            "raw": "KAWAU",
+            "guess": "KAWAU",
+            "error": null
+          },
+          {
+            "raw": "SALAD",
+            "guess": "SALAD",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "PROVE",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "PRYSE",
+            [
+              2,
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "PROVE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "PRYSE",
+            "guess": "PRYSE",
+            "error": null
+          },
+          {
+            "raw": "PROVE",
+            "guess": "PROVE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "GRAPE",
+      "scores": {
+        "won": true,
+        "guesses_used": 3,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRATE",
+            [
+              0,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GRAVE",
+            [
+              2,
+              2,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            "GRAPE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crate",
+            "guess": "CRATE",
+            "error": null
+          },
+          {
+            "raw": "GRAVE",
+            "guess": "GRAVE",
+            "error": null
+          },
+          {
+            "raw": "GRAPE",
+            "guess": "GRAPE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "DODGE",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          [
+            "EMOTE",
+            [
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          ],
+          [
+            "LODGE",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "DODGE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "EMOTE",
+            "guess": "EMOTE",
+            "error": null
+          },
+          {
+            "raw": "LODGE",
+            "guess": "LODGE",
+            "error": null
+          },
+          {
+            "raw": "DODGE",
+            "guess": "DODGE",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "TOUCH",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "TOXIC",
+            [
+              2,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            "TOCKS",
+            [
+              2,
+              2,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "TOUCH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "TOXIC",
+            "guess": "TOXIC",
+            "error": null
+          },
+          {
+            "raw": "TOCKS",
+            "guess": "TOCKS",
+            "error": null
+          },
+          {
+            "raw": "TOUCH",
+            "guess": "TOUCH",
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "answer": "TEACH",
+      "scores": {
+        "won": true,
+        "guesses_used": 4,
+        "invalid_count": 0,
+        "repeated_guesses": 0,
+        "invalid_length_count": 0,
+        "non_ascii_count": 0
+      },
+      "result": {
+        "won": true,
+        "guesses": [
+          [
+            "CRANE",
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            "LEACH",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "PEACH",
+            [
+              0,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            "TEACH",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ]
+        ],
+        "attempts": [
+          {
+            "raw": "crane",
+            "guess": "CRANE",
+            "error": null
+          },
+          {
+            "raw": "LEACH",
+            "guess": "LEACH",
+            "error": null
+          },
+          {
+            "raw": "PEACH",
+            "guess": "PEACH",
+            "error": null
+          },
+          {
+            "raw": "TEACH",
+            "guess": "TEACH",
+            "error": null
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "n": 100,
+    "win_rate": 0.84,
+    "time": 1021.7857305830112,
+    "avg_guesses_when_won": 4.261904761904762,
+    "avg_invalid_per_game": 0.16,
+    "avg_repeats_per_game": 0.02,
+    "avg_invalid_length_per_game": 0.0,
+    "avg_non_ascii_per_game": 0.0
+  }
+}
